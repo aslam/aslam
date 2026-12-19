@@ -1,4 +1,4 @@
-I'm Syed, a software engineer and tech lead in Bangalore. I spend most of my time inside Rails: how it works, how old apps keep up with it, and how to debug it when it surprises you.
+I'm Syed Aslam, a software engineer and tech lead in Bangalore. I spend most of my time inside Rails: how it works, how old apps keep up with it, and how to debug it when it surprises you.
 
 ### Rails tools
 
